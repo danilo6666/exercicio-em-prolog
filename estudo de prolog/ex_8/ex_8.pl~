@@ -1,0 +1,10 @@
+quadrado():-
+    repeat,
+    write('digite uma numero'),
+    read(Num),
+    (   Num == stop->!;(Q is Num*Num,write(Q),fail)).
+
+
+
+
+

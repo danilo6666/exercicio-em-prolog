@@ -1,0 +1,6 @@
+compara() :-
+    write('digite um numero'),
+    read(X),(
+        (   X=<100,write('x e menor ou igual'); x>100,write('x e maior'))
+
+            ).
